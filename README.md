@@ -1,0 +1,1 @@
+查看修改并运行run_training.sh以开启训练
